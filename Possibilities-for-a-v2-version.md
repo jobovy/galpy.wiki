@@ -21,5 +21,5 @@
 
 ## Orbit framework
 
-* **Use a single orbit class**, rather than current ``FullOrbit``, ``RZOrbit``, etc. Can use similar approach to subclassing as for ``WrapperPotential``/``planarWrapperPotential``?
+* ~~**Use a single orbit class**, rather than current ``FullOrbit``, ``RZOrbit``, etc. Can use similar approach to subclassing as for ``WrapperPotential``/``planarWrapperPotential``?~~ **DONE**
 * **More clearly distinguish between an orbit that has not been integrated yet and one that has?**
